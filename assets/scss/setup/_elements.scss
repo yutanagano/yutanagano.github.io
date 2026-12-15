@@ -67,3 +67,12 @@ td {
     padding-right: 0;
   }
 }
+
+// Footnotes
+.footnote-ref::before {
+  content: "[";
+}
+
+.footnote-ref::after {
+  content: "]";
+}

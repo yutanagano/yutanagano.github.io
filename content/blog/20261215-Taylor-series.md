@@ -191,4 +191,5 @@ $$
 
 Put into words, the $n$-th order Taylor polynomial is the unique polynomial of
 degree $\leq n$ whose derivatives at $a$ up to order $n$ are equal to those of
-$f$.
+$f$. And, if you continue the polynomial ad infinitum, you get the Taylor
+series.
